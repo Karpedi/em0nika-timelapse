@@ -7,11 +7,11 @@ Projekt uporablja GitHub Actions za samodejno zajemanje slik vsako uro in ustvar
 <!-- TIMELAPSE_START -->
 ## 🎬 Zadnji dnevni timelapse
 
-📅 **31.12.2026**
+📅 **01.01.2027**
 
-📸 Število slik: **16**
+📸 Število slik: **15**
 
-![Timelapse za 31.12.2026](timelapse/latest.gif)
+![Timelapse za 01.01.2027](timelapse/latest.gif)
 
 <!-- TIMELAPSE_END -->
 
